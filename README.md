@@ -5,7 +5,7 @@ A lightweight `dxgi.dll` proxy for **Minecraft: Bedrock Edition (GDK, Windows x6
 Tested on Minecraft Bedrock 1.26.x.
 
 ## Why this works
-Some older Intel iGPUs (e.g. Skylake / Intel HD 520) fully support Direct3D 12 Feature Level 12_1, Shader Model 6.5, and Resource Binding Tier 3 in hardware, but Minecraft's RenderDragon engine reads `DXGI_ADAPTER_DESC` / `DXGI_ADAPTER_DESC1` at startup and falls back to Direct3D 11 without ever calling `D3D12CreateDevice`.
+Some older Intel iGPUs fully support Direct3D 12 Feature Level 12_1, Shader Model 6.5, and Resource Binding Tier 3 in hardware, but Minecraft's RenderDragon engine reads `DXGI_ADAPTER_DESC` / `DXGI_ADAPTER_DESC1` at startup and falls back to Direct3D 11 without ever calling `D3D12CreateDevice`.
 
 This proxy forwards all `dxgi.dll` exports to `C:\Windows\System32\dxgi.dll` and temporarily spoofs the reported `VendorId` / `DeviceId` / `DedicatedVideoMemory` on Intel adapters (`0x8086`) when `d3d11.dll` is not loaded, allowing RenderDragon to initialize Direct3D 12.
 
