@@ -19,8 +19,6 @@ This proxy forwards all `dxgi.dll` exports to `C:\Windows\System32\dxgi.dll` and
 
 To **uninstall**, simply delete or rename `dxgi.dll` in that folder.
 
-> **Note:** After a Minecraft update, the `WindowsApps\Microsoft.MinecraftUWP_*` folder path changes, so you'll need to copy `dxgi.dll` into the new folder.
-
 ## Building from Source
 Requires Visual Studio with **Desktop development with C++** (MSVC x64 + `ml64`).
 
