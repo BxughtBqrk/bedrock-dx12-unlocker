@@ -31,6 +31,7 @@ build.bat
 This outputs `dxgi.dll`.
 
 ## Requirements & Disclaimer
+- **Intel iGPUs only:** This unlocker currently only works with Intel integrated GPUs (`VendorId 0x8086`).
 - Your GPU and graphics driver must actually support **Direct3D 12 (Feature Level 12_0+)** — this does not add D3D12 support to hardware that lacks it.
 - Update your Intel graphics driver if D3D12 fails to initialize.
 - Use at your own risk.
